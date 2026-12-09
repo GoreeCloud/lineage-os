@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "device": "dre",
+  "model": "DE2117",
+  "architecture": "arm64",
+  "lineage": "24.0",
+  "android": 17,
+  "build_date": "2026-12-04",
+  "metadata_observed": "2026-12-09",
+  "status": "publisher metadata only; bytes and device installation not tested",
+  "sources": [
+    "https://download.lineageos.org/api/v2/devices/dre/builds",
+    "https://github.com/MindTheGapps/17.0.0-arm64/releases/tag/MindTheGapps-17.0.0-arm64-20261127_104311"
+  ],
+  "files": [
+    {
+      "name": "lineage-24.0-20261204-nightly-dre-signed.zip",
+      "size": 1352275724,
+      "sha256": "b96f35112e17bbfad589e53b34bc1545d5bece423a75511391b4dba81b83f2af",
+      "role": "rom",
+      "url": "https://mirrorbits.lineageos.org/full/dre/20261204/lineage-24.0-20261204-nightly-dre-signed.zip"
+    },
+    {
+      "name": "boot.img",
+      "size": 100663296,
+      "sha256": "2876b23591c17f1ea6a9bd5952eb3b995b95422df0111559850abb3af87fbfbf",
+      "role": "recovery-boot",
+      "url": "https://mirrorbits.lineageos.org/full/dre/20261204/boot.img"
+    },
+    {
+      "name": "dtbo.img",
+      "size": 8388608,
+      "sha256": "865afbf6a12b3bb9628b98be8c85b3979b78725f7f4a8587e5bb5489309bc0f8",
+      "role": "boot-stack",
+      "url": "https://mirrorbits.lineageos.org/full/dre/20261204/dtbo.img"
+    },
+    {
+      "name": "super_empty.img",
+      "size": 5184,
+      "sha256": "7f2cb16420dd136a57101a38f691841f783210b6a65e5b66119964d7774336a3",
+      "role": "reference-only-not-install-step",
+      "url": "https://mirrorbits.lineageos.org/full/dre/20261204/super_empty.img"
+    },
+    {
+      "name": "vbmeta.img",
+      "size": 8192,
+      "sha256": "924beadb82fa469f4d808248e2397e310caadd0215f217a6b82b1b1f05ad92ed",
+      "role": "boot-stack",
+      "url": "https://mirrorbits.lineageos.org/full/dre/20261204/vbmeta.img"
+    },
+    {
+      "name": "vendor_boot.img",
+      "size": 100663296,
+      "sha256": "414eafdcfafef57902d91502801191ac977407a4cb6d8013600a5efd2e6b808b",
+      "role": "boot-stack",
+      "url": "https://mirrorbits.lineageos.org/full/dre/20261204/vendor_boot.img"
+    },
+    {
+      "name": "build-manifest.xml",
+      "size": 305436,
+      "sha256": "299dbb654ace3e0b802fb6079f2e28bb33f6fde27ee3ac0f7b36078a3ff62e72",
+      "role": "source-provenance",
+      "url": "https://mirrorbits.lineageos.org/full/dre/20261204/build-manifest.xml"
+    },
+    {
+      "name": "MindTheGapps-17.0.0-arm64-20261127_104311.zip",
+      "size": 544284491,
+      "sha256": "3e4cbb79d9b5caf74ebbbfaacf2097a59c48ad9432eaeff4c879842fda3bbd75",
+      "role": "optional-gapps",
+      "url": "https://github.com/MindTheGapps/17.0.0-arm64/releases/download/MindTheGapps-17.0.0-arm64-20261127_104311/MindTheGapps-17.0.0-arm64-20261127_104311.zip"
+    }
+  ]
+}

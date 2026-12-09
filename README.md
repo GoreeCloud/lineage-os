@@ -20,3 +20,9 @@ Keep original signed ZIPs and images byte-for-byte unchanged. Download from orig
 GoreeCloud UI: accessible tooling; Mesh: scoped future interfaces; Identity: owner-authorized operations; Open Sync: opt-in app-state only; Wardveil: integrity and signing gates; GoreeShield: local-only device metadata and no telemetry. Integration is planned, not qualified. No production infrastructure changes.
 
 Original toolkit code: see [LICENSE](LICENSE). Upstream projects and third-party binaries retain their own licenses. No binary redistribution rights are asserted.
+
+## Download helper (development)
+
+Create a trusted, private local download directory outside the repository. Run `python3 tools/fetch.py /path/to/downloads --with-gapps` for a no-network preview; add `--apply` to actually fetch every pinned file, including optional GApps. Omit `--with-gapps` for the Google-free set. Select one or more exact filenames with repeated `--file`. Downloads stop on failure, never overwrite existing files and publish only after length and SHA-256 match. No automated resume, no hostile/concurrently changed directory support, and no signature or flashing qualification. The full-set verifier expects every manifest entry including optional GApps; Google-free downloads can use a reviewed manifest subset. Copy Partitions remains a separate official-guide step, not a verified manifest entry.
+
+Run `python3 -B -m unittest discover -s tests -v` for synthetic tests. No device operation is performed.

@@ -1,0 +1,12 @@
+downloads/
+evidence/
+*.zip
+*.img
+*.apk
+*.jks
+*.keystore
+*.pk8
+*.pem
+.env
+__pycache__/
+*.pyc
